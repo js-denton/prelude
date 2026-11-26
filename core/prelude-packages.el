@@ -56,6 +56,7 @@
 
 (unless prelude-emacs-old
   (straight-use-package 'magit) ;; инструмент для работы с git
+  (straight-use-package 'emms) ;; пакет для работы с мультимедиa
   (straight-use-package 'vertico) ;; дополнение мини-буфера
   (straight-use-package 'marginalia) ;; подробные аннотации в мини-буфере
   (straight-use-package 'orderless) ;; расширенный стиль дополнения
